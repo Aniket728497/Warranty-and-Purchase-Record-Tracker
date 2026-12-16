@@ -1,171 +1,165 @@
-# PurchaseVault — Warranty & Purchase Record Tracker
+# PurchaseVault
 
-**PurchaseVault** is an offline-first native Android application built with **Java** and **XML** to organize purchase records, receipts, warranties, return deadlines, and pre-return checklists in one place.
+Offline-first Android app for tracking purchases, scanned receipts, warranties, and return deadlines in Java and XML.
 
 ---
 
-## Features
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="docs/screenshots/splash.png" width="190" alt="Launch Screen" /><br />
+      <sub><b>Launch Screen</b></sub>
+    </td>
+    <td align="center">
+      <img src="docs/screenshots/home-dashboard.png" width="190" alt="Home Dashboard" /><br />
+      <sub><b>Home Dashboard</b></sub>
+    </td>
+    <td align="center">
+      <img src="docs/screenshots/purchase-library.png" width="190" alt="Purchase Library" /><br />
+      <sub><b>Purchase Library</b></sub>
+    </td>
+    <td align="center">
+      <img src="docs/screenshots/add-purchase.png" width="190" alt="Add Purchase Sheet" /><br />
+      <sub><b>Add Purchase</b></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## What It Does
 
 - **Home Dashboard (`HomeFragment`)**
-  - Summary counters for total purchases, active warranties, and upcoming deadlines.
-  - **Deadline Horizon (`DeadlineRadarView`)**: Interactive horizontal timeline plotting upcoming warranty expirations and return deadlines within the next 20 days.
-  - **Vault Ledger**: Chronological list of recently added purchases with INR formatting (`PriceFormatUtils`).
-  - **Empty State**: Animated dotted doodle guiding new users to the central `+` button.
-- **Receipt Scanning & Multi-Page OCR**
-  - **CameraX (`ReceiptScannerActivity`)**: Live rear-camera preview with flash/torch toggle and framing guide.
-  - **File & Share Sheet Import (`ReceiptImportActivity`)**: Supports JPEG, PNG, and multi-page PDFs (up to 10 pages via `PdfRenderer`) from the Android Photo Picker, Storage Access Framework, or external **Share Sheet (`ACTION_SEND`)** intents.
-  - **On-Device OCR (`OcrProcessor` + `ReceiptParser`)**: Bundled Google ML Kit Latin text recognition extracts product name, seller, date, price, and invoice number locally without any network call.
-- **Purchase Management (`PurchaseFlowActivity`)**
-  - Guided flow: **Purchase Details** → **Warranty & Returns** → **Summary** → **Saved**.
-  - **Pre-Return / Claim Checklists (`ChecklistItem`)**: Per-purchase checklist items (with quick-add presets and custom items) persisted in Room and toggleable directly from the Quick Overview modal.
-  - **Library-Only Edit Protection**: Editing existing purchases is exclusively gated through `PurchasesFragment` → `QuickPurchaseOverviewBottomSheet` → `EditPurchaseFragment`.
-- **Purchases Library (`PurchasesFragment`)**
-  - Filter chips (`All`, `Active Warranty`, `Expiring Soon`, `Category`) and sorting (`Recent`, `Price ↓`, `Price ↑`, `Nearest Expiry`).
-  - Category-aware Material vector icons across all product categories.
-  - **Expanding Search Capsule** transitioning seamlessly into `SearchActivity` (recent search history + live case-insensitive matching across product name, seller, and invoice number).
-- **Calendar & Deadlines (`CalendarFragment`, `UpcomingDeadlinesActivity`)**
-  - Interactive monthly calendar grid with a 2D direction-aware squash-and-stretch selection indicator.
-  - Color-coded markers for warranties, return deadlines, completed returns, and cached public holidays.
-- **Local Notifications, Security & Backups (`SettingsFragment`)**
-  - Configurable return & warranty reminder intervals powered by `WorkManager` (`DeadlineReminderWorker`) with persistent deduplication.
-  - **Biometric / Device Credential Lock** (`androidx.biometric`) and **Screen Privacy** (`FLAG_SECURE` to mask Recents previews and block screenshots).
-  - **ZIP Backup & Restore (`BackupManager`)**: Exports and restores `manifest.json` (records, checklists, preferences) and receipt/product attachments via Storage Access Framework.
-  - **Appearance**: Light, Dark, and Follow System themes with a shared squash-and-stretch selector pill.
+  - Displays total purchases, active warranties, and upcoming deadline counts.
+  - **Deadline Horizon (`DeadlineRadarView`)** plots warranties and return windows due within the next 20 days.
+  - **Vault Ledger** lists recent purchases formatted in INR (`PriceFormatUtils`).
+- **Receipt Capture & Multi-Page OCR**
+  - Scan receipts directly using **CameraX** (`ReceiptScannerActivity`).
+  - Import JPEG, PNG, or multi-page PDF files (up to 10 pages via `PdfRenderer`) from the Photo Picker, SAF, or Android's Share Sheet (`ACTION_SEND`).
+  - Extract store, product, date, total, and invoice numbers on-device via **ML Kit Text Recognition** (`OcrProcessor`, `ReceiptParser`).
+- **Purchase Library & Search**
+  - Filter active records by **All**, **Active Warranty**, **Expiring Soon**, or **Category**.
+  - Sort by **Recent**, **Price (High/Low)**, or **Nearest Expiry**.
+  - Search across product names, sellers, and invoice numbers (`SearchActivity`) with persistent recent queries.
+- **Calendar & Reminders**
+  - Monthly calendar with a 2D animated selection indicator and markers for warranties, returns, completed items, and public holidays.
+  - Periodic `WorkManager` reminders (`DeadlineReminderWorker`) with configurable lead days and deduplication.
+- **Overview, Editing & Checklists**
+  - Tapping any purchase across Home, Calendar, Search, Library, or Archive opens `QuickPurchaseOverviewBottomSheet`.
+  - Track per-purchase pre-return or claim prerequisites (`ChecklistItem`) directly in Room.
+  - Editing (`EditPurchaseFragment`) is gated to active items opened from `PurchasesFragment`.
+- **Privacy & Backups**
+  - Optional **Biometric / Device Credential Lock** (`BiometricPrompt`) and **Screen Privacy** (`FLAG_SECURE`).
+  - Export and restore full `.zip` archives (`manifest.json` + attachments) through Storage Access Framework (`BackupManager`).
 
 ---
 
 ## Tech Stack
 
-| Component | Technology |
-|---|---|
-| Language & UI | Java 17, XML Layouts, ViewBinding |
-| Design System | Material Components for Android (`1.12.0`), Soft Editorial Dark/Light Theme |
-| Architecture | MVVM + Repository Pattern |
-| Local Database | Room (`2.7.1`, SQLite) |
-| Lifecycle | AndroidX ViewModel & LiveData (`2.8.7`) |
-| Camera & OCR | CameraX (`1.4.2`), Google ML Kit Text Recognition (`16.0.1`) |
-| Background Work | WorkManager (`2.10.0`) |
-| Security | AndroidX Biometric (`1.1.0`), `FLAG_SECURE` |
-| Build Config | AGP `9.4.1`, `minSdk 23`, `targetSdk 37`, `compileSdk 37` |
+| Area | Choice | Version / SDK |
+|---|---|---|
+| Language & UI | Java, XML, ViewBinding | Java 17 |
+| Design | Material Components | `1.12.0` |
+| Architecture | MVVM + Repository | Lifecycle `2.8.7` |
+| Persistence | Room (SQLite) | `2.7.1` |
+| Camera & OCR | CameraX, ML Kit Latin OCR | `1.4.2` / `16.0.1` |
+| Background Jobs | WorkManager | `2.10.0` |
+| Authentication | AndroidX Biometric | `1.1.0` |
+| Build Config | AGP `9.4.1` | `minSdk 23` · `targetSdk 37` |
 
 ---
 
 ## System Architecture
 
-PurchaseVault follows a single-source-of-truth **MVVM + Repository** architecture. No backend server, cloud database, or API keys are required.
+PurchaseVault stores all user data on-device behind a single `PurchaseRepository`. No backend server, cloud database, or API key is used.
 
 ```text
-┌───────────────────────────────────────────────────────────────────────────┐
-│                                 UI Layer                                  │
-│  MainActivity (5-position sliding-pill nav)                               │
-│   ├── HomeFragment ──────────► QuickPurchaseOverviewBottomSheet           │
-│   ├── CalendarFragment ──────► QuickPurchaseOverviewBottomSheet           │
-│   ├── PurchasesFragment ─────► QuickPurchaseOverviewBottomSheet ─► Edit   │
-│   ├── SettingsFragment ──────► ArchivedPurchasesActivity / SAF Backup     │
-│   └── AddPurchaseBottomSheet ► ReceiptScanner / ReceiptImport / Flow      │
-│  SearchActivity (Recent Searches + Live Results)                          │
-└───────────────────────────────┬───────────────────────────────────────────┘
-                                │ observes LiveData / dispatches actions
-┌───────────────────────────────▼───────────────────────────────────────────┐
-│                             ViewModel Layer                               │
-│  HomeViewModel · SearchViewModel · CalendarViewModel                      │
-│  UpcomingDeadlinesViewModel · PurchaseFlowViewModel · ReceiptImportVM     │
-└───────────────────────────────┬───────────────────────────────────────────┘
-                                │
-┌───────────────────────────────▼───────────────────────────────────────────┐
-│                            Repository Layer                               │
-│  PurchaseRepository (Single Source of Truth)                              │
-│  PublicHolidayRepository (Cached ICS Holidays)                            │
-└──────────┬──────────────────────────────┬─────────────────────────────────┘
-           │                              │
-┌──────────▼──────────────┐    ┌──────────▼─────────────────────────────────┐
-│    Local Persistence    │    │         Background & Device Services       │
-│  • PurchaseDatabase v3  │    │  • WorkManager: DeadlineReminderWorker     │
-│    - purchases          │    │                 HolidaySyncWorker          │
-│    - public_holidays    │    │  • CameraX + ML Kit OcrProcessor           │
-│  • AppPreferences       │    │  • BiometricPrompt & FLAG_SECURE           │
-│  • Internal Attachments │    │  • BackupManager (ZIP + manifest.json)     │
-└─────────────────────────┘    └────────────────────────────────────────────┘
+UI (Activities / Fragments / BottomSheets)
+   │  observes LiveData
+   ▼
+ViewModels (Home · Search · Calendar · Deadlines · PurchaseFlow · ReceiptImport)
+   │
+   ▼
+Repositories (PurchaseRepository · PublicHolidayRepository)
+   ├──► Room DB v3 (purchases · public_holidays)
+   ├──► Internal File Storage (receipt & product attachments)
+   ├──► AppPreferences (SharedPreferences)
+   └──► WorkManager (DeadlineReminderWorker · HolidaySyncWorker)
 ```
 
-### Package Structure (`com.purchasevault.app`)
+### Package Layout (`com.purchasevault.app`)
 
-```text
-com.purchasevault.app
-├── activities       # MainActivity, OnboardingActivity, PurchaseFlowActivity,
-│                    # ReceiptScannerActivity, ReceiptImportActivity, SearchActivity,
-│                    # ArchivedPurchasesActivity, UpcomingDeadlinesActivity
-├── adapters         # RecyclerView adapters for Home, Library, Calendar, Search, Onboarding
-├── database         # PurchaseDatabase (v3 + migrations), DAOs (PurchaseDao, PublicHolidayDao),
-│                    # Entities (PurchaseEntity, PublicHolidayEntity), DateConverters
-├── fragments        # HomeFragment, CalendarFragment, PurchasesFragment, SettingsFragment,
-│                    # PurchaseDetailsFragment, WarrantyReturnsFragment, PurchaseSummaryFragment,
-│                    # PurchaseSavedFragment, EditPurchaseFragment, BottomSheets & Dialogs
-├── holidays         # PublicHolidayClient, IcsHolidayParser, HolidaySyncWorker
-├── models           # PurchaseDraft, ChecklistItem, DeadlineEvent, SearchPurchaseItem, etc.
-├── notifications    # ReminderScheduler, DeadlineReminderWorker
-├── preferences      # AppPreferences (settings, recent searches, reminder deduplication)
-├── repositories     # PurchaseRepository, PublicHolidayRepository
-├── scanner          # OcrProcessor, ReceiptParser
-├── storage          # BackupManager (ZIP export/import)
-├── utils            # DateCalcUtils, PriceFormatUtils, ReceiptImageUtils, HapticUtils
-├── viewmodels       # ViewModels for Home, Search, Calendar, Deadlines, PurchaseFlow, Import
-└── views            # DeadlineRadarView, AnimatedDottedArrowView
-```
+| Package | Responsibility |
+|---|---|
+| `activities` | `MainActivity`, `OnboardingActivity`, `PurchaseFlowActivity`, `ReceiptScannerActivity`, `ReceiptImportActivity`, `SearchActivity`, `ArchivedPurchasesActivity`, `UpcomingDeadlinesActivity` |
+| `adapters` | RecyclerView adapters for Home, Library, Calendar, Search, and Onboarding |
+| `database` | `PurchaseDatabase` (v3), `PurchaseDao`, `PublicHolidayDao`, `PurchaseEntity`, `PublicHolidayEntity`, `DateConverters` |
+| `fragments` | Main tabs, purchase flow steps, `QuickPurchaseOverviewBottomSheet`, `AddPurchaseBottomSheet`, `DeletePurchaseDialogFragment` |
+| `holidays` | `PublicHolidayClient`, `IcsHolidayParser`, `HolidaySyncWorker` |
+| `models` | `PurchaseDraft`, `ChecklistItem`, `DeadlineEvent`, `SearchPurchaseItem`, `ImportedReceiptFile` |
+| `notifications` | `ReminderScheduler`, `DeadlineReminderWorker` |
+| `preferences` | `AppPreferences` (theme, security toggles, reminder lead days, recent searches, reminder keys) |
+| `repositories` | `PurchaseRepository`, `PublicHolidayRepository` |
+| `scanner` | `OcrProcessor`, `ReceiptParser` |
+| `storage` | `BackupManager` (ZIP export/restore) |
+| `utils` | `DateCalcUtils`, `PriceFormatUtils`, `ReceiptImageUtils`, `HapticUtils` |
+| `viewmodels` | Screen-scoped and flow-scoped `ViewModel` classes |
+| `views` | `DeadlineRadarView`, `AnimatedDottedArrowView` |
 
-### Database Schema (`PurchaseDatabase`, Version 3)
+### Room Database (`PurchaseDatabase`, v3)
 
-- **`purchases`** (`PurchaseEntity`): Stores product metadata (`id`, `product_name`, `category`, `seller`, `purchase_date`, `purchase_price`, `invoice_number`, `notes`), attachment file paths (`receipt_image_path`, `product_image_path`), warranty fields (`has_warranty`, `warranty_provider`, `warranty_duration`, `warranty_start_date`, `warranty_expiration_date`), return fields (`has_return`, `return_completed`, `return_period`, `return_start_date`, `return_deadline`), `is_archived`, `checklist_json` (added in `MIGRATION_2_3`), and timestamps.
-- **`public_holidays`** (`PublicHolidayEntity`): Caches parsed public holidays locally for offline calendar display.
+| Table | Entity | Key Fields |
+|---|---|---|
+| `purchases` | `PurchaseEntity` | `id`, `product_name`, `category`, `seller`, `purchase_date`, `purchase_price`, `invoice_number`, `notes`, `receipt_image_path`, `product_image_path`, warranty/return flags & dates, `is_archived`, `checklist_json` (`MIGRATION_2_3`), timestamps |
+| `public_holidays` | `PublicHolidayEntity` | Cached holiday dates and titles for offline Calendar display |
 
 ---
 
-## Endpoints & Integration Points
+## Endpoints & System Integrations
 
-PurchaseVault has **no custom backend or REST API** — all purchase data, receipt images, OCR, reminders, and backups stay strictly on-device.
+### External Endpoint (Read-Only, Cached Locally)
 
-### 1. External Network Endpoint (Optional Cached Holiday Sync)
-
-| Method | Endpoint | Purpose | Handler |
+| Method | URL | Purpose | Components |
 |---|---|---|---|
-| `GET` | `https://calendar.google.com/calendar/ical/en.indian%23holiday%40group.v.calendar.google.com/public/basic.ics` | Fetches public holiday `.ics` feed in the background and caches events in Room (`public_holidays`) | `PublicHolidayClient` / `HolidaySyncWorker` / `IcsHolidayParser` |
+| `GET` | `https://calendar.google.com/calendar/ical/en.indian%23holiday%40group.v.calendar.google.com/public/basic.ics` | Syncs Indian public holidays into Room (`public_holidays`) | `PublicHolidayClient`, `HolidaySyncWorker`, `IcsHolidayParser` |
 
-### 2. Android System Entry Points & Intents
+### Android Intents & Background Entry Points
 
-| Mechanism | Filter / Contract | Target | Purpose |
+| Entry Point | Contract / Filter | Target | Purpose |
 |---|---|---|---|
-| Share Sheet (`ACTION_SEND`) | `image/*`, `application/pdf` | `ReceiptImportActivity` | One-tap receipt import from Gmail, WhatsApp, or Files into OCR |
-| Photo Picker / SAF | `ACTION_OPEN_DOCUMENT`, `CreateDocument` | `ReceiptImportActivity`, `SettingsFragment` | Import receipt images/PDFs and export/restore `.zip` backups |
-| WorkManager | Periodic background work | `DeadlineReminderWorker`, `HolidaySyncWorker` | Local deadline notifications and periodic holiday cache refresh |
-| BiometricPrompt | `BIOMETRIC_STRONG \| BIOMETRIC_WEAK \| DEVICE_CREDENTIAL` | `MainActivity` | Optional vault unlock gate on app resume |
+| Share Sheet | `ACTION_SEND` (`image/*`, `application/pdf`) | `ReceiptImportActivity` | Share receipts directly from external apps into OCR |
+| Storage Access | Photo Picker, `ACTION_OPEN_DOCUMENT`, `CreateDocument` | `ReceiptImportActivity`, `SettingsFragment` | Import images/PDFs and export/restore `.zip` backups |
+| Background Work | `WorkManager` periodic tasks | `DeadlineReminderWorker`, `HolidaySyncWorker` | Local deadline alerts and holiday cache updates |
+| Security Gate | `BiometricPrompt` (`BIOMETRIC_STRONG \| WEAK \| DEVICE_CREDENTIAL`) | `MainActivity` | Optional lock screen on app resume |
 
 ---
 
-## Building & Running Tests
+## Build & Testing
 
-### Prerequisites
-- Android Studio with JDK 17+ (or Android Studio's bundled JBR)
-- Android SDK Platform 37
-
-### Gradle Commands (Windows PowerShell)
+### Commands
 
 ```powershell
-# Run local JVM unit tests
+# Run JVM unit tests
 .\gradlew.bat testDebugUnitTest --no-daemon
 
 # Build debug APK
 .\gradlew.bat assembleDebug --no-daemon
 
-# Install onto a connected device or emulator
+# Install on a connected device or emulator
 .\gradlew.bat installDebug --no-daemon
 ```
 
-### Unit Tests (`app/src/test/java/com/purchasevault/app/`)
-- `ChecklistItemTest` — JSON serialization/deserialization and malformed input handling
-- `DateCalcUtilsTest` — Storage/display date formatting and calendar-day difference calculations
-- `DeadlineReminderKeyTest` — Notification deduplication key stability
-- `IcsHolidayParserTest` — Public holiday `.ics` parsing
-- `PriceFormatUtilsTest` — Indian numbering system comma & `₹` formatting
-- `PurchaseEntityMappingTest` — `PurchaseDraft` ↔ `PurchaseEntity` mapping
-- `ReceiptParserTest` — OCR receipt text extraction heuristics
-- `UpcomingDeadlinesFilterTest` — Strict 20-day upcoming deadline filtering
+### Unit Test Suite (`app/src/test/java/com/purchasevault/app/`)
+
+| Test Class | Coverage |
+|---|---|
+| `ChecklistItemTest` | Checklist JSON round-trip and malformed input handling |
+| `DateCalcUtilsTest` | `dd-MM-yyyy` storage parsing, display formatting, and day offsets |
+| `DeadlineReminderKeyTest` | Reminder deduplication key stability |
+| `IcsHolidayParserTest` | `.ics` holiday feed parsing |
+| `PriceFormatUtilsTest` | Indian numbering format and `₹` prefixing |
+| `PurchaseEntityMappingTest` | `PurchaseDraft` ↔ `PurchaseEntity` conversion |
+| `ReceiptParserTest` | OCR text extraction heuristics |
+| `UpcomingDeadlinesFilterTest` | 20-day upcoming deadline window filtering |
