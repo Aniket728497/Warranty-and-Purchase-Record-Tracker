@@ -5,36 +5,40 @@
 ### App Screenshots
 
 #### Core Dashboards & Library
-<table>
-  <tr>
-    <td align="center">
-      <img src="docs/screenshots/home-dashboard.png" width="220" alt="Home Dashboard" /><br />
-      <sub><b>Home Dashboard</b><br />Deadline Horizon, Vault Ledger &amp; stats</sub>
-    </td>
-    <td align="center">
-      <img src="docs/screenshots/calendar.png" width="220" alt="Calendar & Deadlines" /><br />
-      <sub><b>Calendar &amp; Deadlines</b><br />Monthly indicators, holidays &amp; bottom fade</sub>
-    </td>
-    <td align="center">
-      <img src="docs/screenshots/purchase-library.png" width="220" alt="Purchase Library" /><br />
-      <sub><b>Purchase Library</b><br />Category icons, filter chips &amp; expanding search</sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="docs/screenshots/home-dashboard.png" width="220" alt="Home Dashboard" /><br />
+        <sub><b>Home Dashboard</b></sub>
+      </td>
+      <td align="center">
+        <img src="docs/screenshots/calendar.png" width="220" alt="Calendar & Deadlines" /><br />
+        <sub><b>Calendar &amp; Deadlines</b></sub>
+      </td>
+      <td align="center">
+        <img src="docs/screenshots/purchase-library.png" width="220" alt="Purchase Library" /><br />
+        <sub><b>Purchase Library</b></sub>
+      </td>
+    </tr>
+  </table>
+</div>
 
 #### Launch & Purchase Capture
-<table>
-  <tr>
-    <td align="center">
-      <img src="docs/screenshots/splash.png" width="220" alt="Launch Screen" /><br />
-      <sub><b>Launch Screen</b><br />PurchaseVault emblem</sub>
-    </td>
-    <td align="center">
-      <img src="docs/screenshots/add-purchase.png" width="220" alt="Add Purchase Sheet" /><br />
-      <sub><b>Add Purchase Modal</b><br />Camera, PDF/Photo OCR &amp; manual entry with blur</sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="docs/screenshots/splash.png" width="220" alt="Launch Screen" /><br />
+        <sub><b>Launch Screen</b></sub>
+      </td>
+      <td align="center">
+        <img src="docs/screenshots/add-purchase.png" width="220" alt="Add Purchase" /><br />
+        <sub><b>Add Purchase</b></sub>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
