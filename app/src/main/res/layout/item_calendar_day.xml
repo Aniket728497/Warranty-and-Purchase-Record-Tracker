@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="46dp"
+    android:background="?attr/selectableItemBackgroundBorderless"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingVertical="2dp">
+
+    <FrameLayout
+        android:id="@+id/day_highlight_circle"
+        android:layout_width="32dp"
+        android:layout_height="32dp">
+
+        <TextView
+            android:id="@+id/tv_day_number"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textAppearance="@style/TextAppearance.PurchaseVault.Body"
+            tools:text="14" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="6dp"
+        android:layout_marginTop="2dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <View
+            android:id="@+id/dot_warranty"
+            android:layout_width="4dp"
+            android:layout_height="4dp"
+            android:layout_marginHorizontal="1.5dp"
+            android:background="@drawable/bg_status_badge"
+            android:backgroundTint="?attr/colorPrimary"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <View
+            android:id="@+id/dot_return"
+            android:layout_width="4dp"
+            android:layout_height="4dp"
+            android:layout_marginHorizontal="1.5dp"
+            android:background="@drawable/bg_status_badge"
+            android:backgroundTint="?attr/colorWarning"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <View
+            android:id="@+id/dot_completed"
+            android:layout_width="4dp"
+            android:layout_height="4dp"
+            android:layout_marginHorizontal="1.5dp"
+            android:background="@drawable/bg_status_badge"
+            android:backgroundTint="?attr/colorSuccess"
+            android:visibility="gone" />
+
+        <View
+            android:id="@+id/dot_holiday"
+            android:layout_width="4dp"
+            android:layout_height="4dp"
+            android:layout_marginHorizontal="1.5dp"
+            android:background="@drawable/bg_status_badge"
+            android:backgroundTint="?attr/colorError"
+            android:visibility="gone" />
+    </LinearLayout>
+
+</LinearLayout>

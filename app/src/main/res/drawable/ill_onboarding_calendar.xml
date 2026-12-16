@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+
+    <!-- Subtle background glow -->
+    <path
+        android:fillColor="#1AE8BB78"
+        android:pathData="M120,90m-68,0a68,68 0,1 1,136 0a68,68 0,1 1,-136 0" />
+
+    <!-- Calendar Card -->
+    <path
+        android:fillColor="@color/pv_dark_surface"
+        android:pathData="M54,44C54,37.37 59.37,32 66,32H174C180.63,32 186,37.37 186,44V136C186,142.63 180.63,148 174,148H66C59.37,148 54,142.63 54,136V44Z" />
+
+    <!-- Calendar Top Header -->
+    <path
+        android:fillColor="@color/pv_dark_surface_variant"
+        android:pathData="M54,44C54,37.37 59.37,32 66,32H174C180.63,32 186,37.37 186,44V60H54V44Z" />
+
+    <!-- Calendar Binding Rings -->
+    <path
+        android:fillColor="@color/pv_dark_primary"
+        android:pathData="M82,26H90V40H82V26ZM150,26H158V40H150V26Z" />
+
+    <!-- Calendar Grid Cells -->
+    <path
+        android:fillColor="@color/pv_dark_surface_variant"
+        android:pathData="M72,72H88V84H72V72ZM98,72H114V84H98V72ZM124,72H140V84H124V72ZM150,72H166V84H150V72Z" />
+    <path
+        android:fillColor="@color/pv_dark_surface_variant"
+        android:pathData="M72,94H88V106H72V94ZM124,94H140V106H124V94ZM150,94H166V106H150V94Z" />
+    <path
+        android:fillColor="@color/pv_dark_surface_variant"
+        android:pathData="M72,116H88V128H72V116ZM98,116H114V128H98V116ZM150,116H166V128H150V116Z" />
+
+    <!-- Highlighted Return Deadline Cell (Peach) -->
+    <path
+        android:fillColor="@color/pv_dark_warning"
+        android:pathData="M98,94H114V106H98V94Z" />
+
+    <!-- Highlighted Warranty Cell (Mint) -->
+    <path
+        android:fillColor="@color/pv_dark_success"
+        android:pathData="M124,116H140V128H124V116Z" />
+
+    <!-- Floating Reminder Bell Badge (Top Right) -->
+    <path
+        android:fillColor="@color/pv_dark_primary"
+        android:pathData="M178,44m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0" />
+    <path
+        android:fillColor="@color/pv_dark_text_primary"
+        android:pathData="M178,52C179.1,52 180,51.1 180,50H176C176,51.1 176.9,52 178,52ZM184,46V41C184,37.93 182.36,35.36 179.5,34.68V34C179.5,33.17 178.83,32.5 178,32.5C177.17,32.5 176.5,33.17 176.5,34V34.68C173.63,35.36 172,37.92 172,41V46L170,48V49H186V48L184,46Z" />
+</vector>

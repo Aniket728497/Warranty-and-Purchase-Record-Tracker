@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    tools:context=".fragments.PurchasesFragment">
+
+    <LinearLayout
+        android:id="@+id/purchases_header"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/spacing_screen_horizontal"
+        android:paddingTop="@dimen/spacing_card_padding"
+        android:paddingBottom="@dimen/spacing_component"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <FrameLayout
+            android:id="@+id/purchases_title_row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="44dp">
+
+            <TextView
+                android:id="@+id/tv_purchases_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical|start"
+                android:paddingEnd="52dp"
+                android:text="@string/title_purchases"
+                android:textAppearance="@style/TextAppearance.PurchaseVault.HeadlineLarge" />
+
+            <ImageView
+                android:id="@+id/btn_back_ghost"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_gravity="center_vertical|start"
+                android:alpha="0"
+                android:background="@drawable/bg_circle_button"
+                android:importantForAccessibility="no"
+                android:padding="11dp"
+                android:src="@drawable/ic_arrow_back"
+                android:visibility="invisible"
+                app:tint="?attr/colorOnSurface" />
+
+            <View
+                android:id="@+id/search_capsule_bg"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_gravity="center_vertical" />
+
+            <TextView
+                android:id="@+id/tv_search_placeholder"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginStart="96dp"
+                android:layout_marginEnd="14dp"
+                android:alpha="0"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/search_input_hint"
+                android:textAppearance="@style/TextAppearance.PurchaseVault.Body"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                android:visibility="invisible" />
+
+            <ImageView
+                android:id="@+id/iv_search_icon"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_gravity="center_vertical|end"
+                android:layout_marginEnd="12dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_search"
+                app:tint="?attr/colorOnSurface" />
+
+            <View
+                android:id="@+id/btn_search_hit"
+                android:layout_width="48dp"
+                android:layout_height="44dp"
+                android:layout_gravity="center_vertical|end"
+                android:background="@null"
+                android:clickable="true"
+                android:contentDescription="@string/home_search_hint"
+                android:focusable="true" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tv_purchases_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:textAppearance="@style/TextAppearance.PurchaseVault.SupportingText"
+            tools:text="5 active purchases" />
+    </LinearLayout>
+
+    <HorizontalScrollView
+        android:id="@+id/hsv_purchases_filters"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:clipToPadding="false"
+        android:paddingHorizontal="@dimen/spacing_screen_horizontal"
+        android:paddingTop="@dimen/spacing_small"
+        android:paddingBottom="@dimen/spacing_xs"
+        android:scrollbars="none"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/purchases_header">
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chip_group_filters"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:chipSpacingHorizontal="8dp"
+            app:singleLine="true">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_filter_all"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="@string/filter_all" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_filter_active_warranty"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/filter_active_warranty" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_filter_expiring_soon"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/filter_expiring_soon" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_filter_category"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/filter_category_all" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_sort_mode"
+                style="@style/Widget.Material3.Chip.Assist"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/sort_recent" />
+        </com.google.android.material.chip.ChipGroup>
+    </HorizontalScrollView>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_purchases_library"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:paddingHorizontal="@dimen/spacing_screen_horizontal"
+        android:paddingBottom="@dimen/spacing_section"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/hsv_purchases_filters"
+        tools:listitem="@layout/item_purchase_library" />
+
+    <LinearLayout
+        android:id="@+id/layout_purchases_empty"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_section"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/hsv_purchases_filters">
+
+        <FrameLayout
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:background="@drawable/bg_circle_icon">
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_gravity="center"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_empty_sad_face"
+                app:tint="?attr/colorPrimary" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tv_empty_library_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_card_padding"
+            android:gravity="center"
+            android:text="@string/empty_library_title"
+            android:textAppearance="@style/TextAppearance.PurchaseVault.ScreenHeading" />
+
+        <TextView
+            android:id="@+id/tv_empty_library_subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_small"
+            android:gravity="center"
+            android:maxWidth="280dp"
+            android:text="@string/empty_library_subtitle"
+            android:textAppearance="@style/TextAppearance.PurchaseVault.SupportingText" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

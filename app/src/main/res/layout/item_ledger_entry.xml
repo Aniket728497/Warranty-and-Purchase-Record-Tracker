@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:minHeight="56dp"
+    android:orientation="horizontal"
+    android:paddingEnd="@dimen/spacing_card_padding"
+    android:paddingStart="12dp">
+
+    <!-- Timeline Rail -->
+    <LinearLayout
+        android:layout_width="20dp"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <com.purchasevault.app.views.DottedVerticalLineView
+            android:id="@+id/line_top"
+            android:layout_width="6dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <View
+            android:id="@+id/dot_ledger_marker"
+            android:layout_width="7dp"
+            android:layout_height="7dp"
+            android:layout_marginVertical="3dp"
+            android:background="@drawable/bg_status_badge"
+            android:backgroundTint="?attr/colorOnSurfaceVariant" />
+
+        <com.purchasevault.app.views.DottedVerticalLineView
+            android:id="@+id/line_bottom"
+            android:layout_width="6dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+    </LinearLayout>
+
+    <!-- Product Name + Seller & Date -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="10dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:paddingVertical="10dp">
+
+        <TextView
+            android:id="@+id/tv_ledger_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.PurchaseVault.CardTitle"
+            android:textSize="14sp"
+            tools:text="Cooker" />
+
+        <TextView
+            android:id="@+id/tv_ledger_store_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.PurchaseVault.SupportingText"
+            android:textSize="12sp"
+            tools:text="goo · Jan 10, 2027" />
+    </LinearLayout>
+
+    <!-- Purchase Price -->
+    <TextView
+        android:id="@+id/tv_ledger_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.PurchaseVault.Numerical"
+        tools:text="₹2,300" />
+
+</LinearLayout>

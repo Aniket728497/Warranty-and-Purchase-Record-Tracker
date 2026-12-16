@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:minHeight="44dp"
+    android:orientation="horizontal"
+    android:paddingHorizontal="14dp"
+    android:paddingVertical="9dp">
+
+    <View
+        android:id="@+id/view_radar_dot"
+        android:layout_width="8dp"
+        android:layout_height="8dp"
+        android:background="@drawable/bg_status_badge"
+        tools:backgroundTint="?attr/colorWarning" />
+
+    <TextView
+        android:id="@+id/tv_radar_product"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textAppearance="@style/TextAppearance.PurchaseVault.CardTitle"
+        android:textSize="13sp"
+        tools:text="Spatula" />
+
+    <TextView
+        android:id="@+id/tv_radar_type_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:textAppearance="@style/TextAppearance.PurchaseVault.SupportingText"
+        android:textSize="12sp"
+        tools:text="Return · Dec 29" />
+
+    <TextView
+        android:id="@+id/tv_radar_days"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:textAppearance="@style/TextAppearance.PurchaseVault.Metadata"
+        android:textSize="11sp"
+        tools:text="14d"
+        tools:textColor="?attr/colorWarning" />
+
+</LinearLayout>

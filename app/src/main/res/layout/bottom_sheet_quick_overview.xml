@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_bottom_sheet"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/spacing_component"
+    android:paddingBottom="@dimen/spacing_card_padding">
+
+    <!-- Drag Handle -->
+    <View
+        android:id="@+id/view_drag_handle"
+        android:layout_width="36dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:alpha="0.6"
+        android:background="@drawable/bg_status_badge"
+        android:backgroundTint="?attr/colorOutline" />
+
+    <!-- Scrollable Overview Content -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/spacing_component"
+        android:layout_weight="1"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/spacing_screen_horizontal"
+            android:paddingBottom="@dimen/spacing_card_padding">
+
+            <!-- Product Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingVertical="4dp">
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/iv_overview_product_image"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginEnd="@dimen/spacing_component"
+                    android:importantForAccessibility="no"
+                    android:scaleType="centerCrop"
+                    android:visibility="gone"
+                    app:shapeAppearanceOverlay="@style/ShapeAppearance.PurchaseVault.SmallComponent" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tv_overview_product_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textAppearance="@style/TextAppearance.PurchaseVault.ScreenHeading"
+                        tools:text="Spatula" />
+
+                    <TextView
+                        android:id="@+id/tv_overview_category"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:textAppearance="@style/TextAppearance.PurchaseVault.SupportingText"
+                        tools:text="Home Appliances" />
+                </LinearLayout>
+
+                <ImageButton
+                    android:id="@+id/btn_overview_edit"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:layout_gravity="top"
+                    android:layout_marginStart="8dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/cd_edit_purchase"
+                    android:padding="10dp"
+                    android:src="@drawable/ic_edit_manual"
+                    android:visibility="gone"
+                    app:tint="?attr/colorPrimary" />
+            </LinearLayout>
+
+            <View
+                style="@style/Widget.PurchaseVault.Divider"
+                android:layout_marginVertical="14dp" />
+
+            <!-- Purchase Information -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/overview_section_purchase"
+                android:textAppearance="@style/TextAppearance.PurchaseVault.EditorialEyebrow" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/label_seller"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.SupportingText" />
+
+                <TextView
+                    android:id="@+id/tv_overview_seller"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.Body"
+                    tools:text="Vijay Sales" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/label_purchase_date"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.SupportingText" />
+
+                <TextView
+                    android:id="@+id/tv_overview_purchase_date"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.Body"
+                    tools:text="Dec 15, 2026" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/label_purchase_price"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.SupportingText" />
+
+                <TextView
+                    android:id="@+id/tv_overview_price"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.Numerical"
+                    tools:text="₹1,200" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/row_overview_invoice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/label_invoice_number"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.SupportingText" />
+
+                <TextView
+                    android:id="@+id/tv_overview_invoice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.Body"
+                    tools:text="BBY-2026-88412" />
+            </LinearLayout>
+
+            <View
+                style="@style/Widget.PurchaseVault.Divider"
+                android:layout_marginVertical="14dp" />
+
+            <!-- Warranty Section -->
+            <TextView
+                android:id="@+id/tv_overview_warranty_eyebrow"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/overview_section_warranty"
+                android:textAppearance="@style/TextAppearance.PurchaseVault.EditorialEyebrow" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/overview_label_status"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.SupportingText" />
+
+                <TextView
+                    android:id="@+id/tv_overview_warranty_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.Body"
+                    tools:text="Active"
+                    tools:textColor="?attr/colorSuccess" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/row_overview_warranty_duration"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/overview_label_duration"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.SupportingText" />
+
+                <TextView
+                    android:id="@+id/tv_overview_warranty_duration"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.Body"
+                    tools:text="12 months (1 year)" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/row_overview_warranty_expiry"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/overview_label_expires"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.SupportingText" />
+
+                <TextView
+                    android:id="@+id/tv_overview_warranty_expiry"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.Body"
+                    tools:text="Jan 1, 2027" />
+            </LinearLayout>
+
+            <View
+                style="@style/Widget.PurchaseVault.Divider"
+                android:layout_marginVertical="14dp" />
+
+            <!-- Return Section -->
+            <TextView
+                android:id="@+id/tv_overview_return_eyebrow"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/overview_section_return"
+                android:textAppearance="@style/TextAppearance.PurchaseVault.EditorialEyebrow" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/overview_label_status"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.SupportingText" />
+
+                <TextView
+                    android:id="@+id/tv_overview_return_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.Body"
+                    tools:text="Upcoming"
+                    tools:textColor="?attr/colorWarning" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/row_overview_return_deadline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/overview_label_deadline"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.SupportingText" />
+
+                <TextView
+                    android:id="@+id/tv_overview_return_deadline"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.Body"
+                    tools:text="Dec 29, 2026" />
+            </LinearLayout>
+
+            <!-- Pre-Return / Claim Checklist (omitted if empty) -->
+            <LinearLayout
+                android:id="@+id/layout_overview_checklist"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <View
+                    style="@style/Widget.PurchaseVault.Divider"
+                    android:layout_marginVertical="14dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/overview_section_checklist"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.EditorialEyebrow" />
+
+                <LinearLayout
+                    android:id="@+id/container_overview_checklist"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:orientation="vertical" />
+            </LinearLayout>
+
+            <!-- Notes Section (omitted if empty) -->
+            <LinearLayout
+                android:id="@+id/layout_overview_notes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <View
+                    style="@style/Widget.PurchaseVault.Divider"
+                    android:layout_marginVertical="14dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/overview_section_notes"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.EditorialEyebrow" />
+
+                <TextView
+                    android:id="@+id/tv_overview_notes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.Body"
+                    tools:text="Midnight Black · Paid via UPI" />
+            </LinearLayout>
+
+            <!-- Attachments Section (omitted if none exist) -->
+            <LinearLayout
+                android:id="@+id/layout_overview_attachments"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <View
+                    style="@style/Widget.PurchaseVault.Divider"
+                    android:layout_marginVertical="14dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/overview_section_attachments"
+                    android:textAppearance="@style/TextAppearance.PurchaseVault.EditorialEyebrow" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_view_receipt"
+                        style="@style/Widget.PurchaseVault.Button.Outlined"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/overview_action_view_receipt"
+                        android:visibility="gone" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_view_product_photo"
+                        style="@style/Widget.PurchaseVault.Button.Outlined"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:text="@string/overview_action_view_photo"
+                        android:visibility="gone" />
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <View style="@style/Widget.PurchaseVault.Divider" />
+
+    <!-- Primary Action: View Full Details -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_view_full_details"
+        style="@style/Widget.PurchaseVault.Button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/spacing_screen_horizontal"
+        android:layout_marginTop="@dimen/spacing_component"
+        android:text="@string/overview_action_full_details" />
+
+    <!-- Secondary Destructive Action: Delete Purchase -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_overview_delete"
+        style="@style/Widget.PurchaseVault.Button.Outlined"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/spacing_screen_horizontal"
+        android:layout_marginTop="10dp"
+        android:text="@string/action_delete_purchase"
+        android:textColor="?attr/colorError"
+        app:strokeColor="?attr/colorError" />
+
+</LinearLayout>

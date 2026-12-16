@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:paddingHorizontal="@dimen/spacing_screen_horizontal">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toTopOf="@id/saved_bottom_buttons"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.purchasevault.app.views.AnimatedCheckmarkView
+            android:id="@+id/animated_checkmark"
+            android:layout_width="96dp"
+            android:layout_height="96dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_section"
+            android:gravity="center"
+            android:text="@string/saved_title"
+            android:textAppearance="@style/TextAppearance.PurchaseVault.HeadlineLarge" />
+
+        <TextView
+            android:id="@+id/tv_saved_subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_component"
+            android:gravity="center"
+            android:maxWidth="300dp"
+            android:textAppearance="@style/TextAppearance.PurchaseVault.SupportingText"
+            tools:text="Sony WH-1000XM5 Headphones has been added to your vault with warranty and return reminders." />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/saved_bottom_buttons"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="@dimen/spacing_section"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_view_purchase"
+            style="@style/Widget.PurchaseVault.Button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/action_view_purchase" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_go_to_home"
+            style="@style/Widget.PurchaseVault.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/action_go_to_home" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

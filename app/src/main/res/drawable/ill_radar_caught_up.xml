@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+
+    <!-- Calm horizon line -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M5,26 L35,26"
+        android:strokeColor="@color/pv_dark_outline"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.5" />
+
+    <!-- Soft mint check circle -->
+    <path
+        android:fillColor="@color/pv_dark_success_container"
+        android:pathData="M20,17m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0" />
+
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M16,17.2 L18.8,20 L24.2,14.4"
+        android:strokeColor="@color/pv_dark_success"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="1.8" />
+</vector>

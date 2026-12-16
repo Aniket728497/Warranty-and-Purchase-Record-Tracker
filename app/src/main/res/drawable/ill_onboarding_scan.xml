@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+
+    <!-- Subtle background glow -->
+    <path
+        android:fillColor="#1A83BFA5"
+        android:pathData="M120,90m-68,0a68,68 0,1 1,136 0a68,68 0,1 1,-136 0" />
+
+    <!-- Smartphone Frame -->
+    <path
+        android:fillColor="@color/pv_dark_surface_variant"
+        android:pathData="M50,38C50,32.48 54.48,28 60,28H106C111.52,28 116,32.48 116,38V134C116,139.52 111.52,144 106,144H60C54.48,144 50,139.52 50,134V38Z" />
+    <path
+        android:fillColor="@color/pv_dark_background"
+        android:pathData="M56,42H110V130H56V42Z" />
+
+    <!-- Receipt inside Phone -->
+    <path
+        android:fillColor="@color/pv_dark_text_primary"
+        android:pathData="M65,54H101V118L96,114L91,118L86,114L81,118L76,114L71,118L65,114V54Z" />
+    <path
+        android:fillColor="@color/pv_dark_text_secondary"
+        android:pathData="M71,64H95V67H71V64ZM71,72H91V75H71V72ZM71,80H88V83H71V80Z" />
+
+    <!-- Lavender Scan Beam -->
+    <path
+        android:fillColor="#557779C9"
+        android:pathData="M56,86H110V98H56V86Z" />
+    <path
+        android:fillColor="@color/pv_dark_primary"
+        android:pathData="M54,91H112V93.5H54V91Z" />
+
+    <!-- Extracted Data Card (Right) -->
+    <path
+        android:fillColor="@color/pv_dark_surface"
+        android:pathData="M126,52C126,46.48 130.48,42 136,42H186C191.52,42 196,46.48 196,52V124C196,129.52 191.52,134 186,134H136C130.48,134 126,129.52 126,124V52Z" />
+
+    <!-- Extracted Pills -->
+    <path
+        android:fillColor="@color/pv_dark_primary"
+        android:pathData="M136,56H164V62H136V56Z" />
+    <path
+        android:fillColor="@color/pv_dark_text_secondary"
+        android:pathData="M136,70H184V74H136V70ZM136,80H174V84H136V80Z" />
+
+    <!-- Extracted Price Tag (Mint) -->
+    <path
+        android:fillColor="@color/pv_dark_success_container"
+        android:pathData="M136,96C136,92.69 138.69,90 142,90H180C183.31,90 186,92.69 186,96V116C186,119.31 183.31,122 180,122H142C138.69,122 136,119.31 136,116V96Z" />
+    <path
+        android:fillColor="@color/pv_dark_success"
+        android:pathData="M144,104H174V108H144V104Z" />
+
+    <!-- Floating Sparkle Dots -->
+    <path
+        android:fillColor="@color/pv_dark_warning"
+        android:pathData="M121,76m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="@color/pv_dark_primary"
+        android:pathData="M119,62m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+</vector>

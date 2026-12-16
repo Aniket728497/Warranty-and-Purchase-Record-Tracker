@@ -1,0 +1,72 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+android {
+    namespace 'com.purchasevault.app'
+    compileSdk 37
+
+    defaultConfig {
+        applicationId "com.purchasevault.app"
+        minSdk 23
+        targetSdk 37
+        versionCode 1
+        versionName "1.0.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        viewBinding true
+    }
+}
+
+dependencies {
+    // Core AndroidX & Material
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.activity
+    implementation libs.fragment
+    implementation libs.constraintlayout
+    implementation libs.recyclerview
+
+    // Lifecycle (ViewModel & LiveData)
+    implementation libs.lifecycle.viewmodel
+    implementation libs.lifecycle.livedata
+
+    // Room Persistence
+    implementation libs.room.runtime
+    annotationProcessor libs.room.compiler
+
+    // CameraX
+    implementation libs.camera.core
+    implementation libs.camera.camera2
+    implementation libs.camera.lifecycle
+    implementation libs.camera.view
+
+    // On-device OCR (Google ML Kit bundled Latin model)
+    implementation libs.mlkit.text.recognition
+
+    // Background Work
+    implementation libs.work.runtime
+
+    // Security / Biometric Lock
+    implementation libs.biometric
+
+    // Testing
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimal shield/receipt emblem in PurchaseVault lavender & mint -->
+    <path
+        android:fillColor="@color/pv_dark_primary"
+        android:pathData="M54,24L32,33.5V51.5C32,65.8 41.4,79.1 54,83C66.6,79.1 76,65.8 76,51.5V33.5L54,24Z" />
+    <path
+        android:fillColor="@color/pv_dark_text_primary"
+        android:pathData="M50.5,61.2L42.3,53L45.1,50.2L50.5,55.6L62.9,43.2L65.7,46L50.5,61.2Z" />
+</vector>

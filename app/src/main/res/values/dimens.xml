@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Screen & Layout Spacing -->
+    <dimen name="spacing_screen_horizontal">16dp</dimen>
+    <dimen name="spacing_section">24dp</dimen>
+    <dimen name="spacing_component">12dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_card_padding">16dp</dimen>
+
+    <!-- Component Heights -->
+    <dimen name="height_button">48dp</dimen>
+    <dimen name="height_button_compact">40dp</dimen>
+    <dimen name="height_input_field">56dp</dimen>
+    <dimen name="size_touch_target_min">48dp</dimen>
+
+    <!-- Corner Radii (Selective Editorial Geometry Hierarchy) -->
+    <dimen name="radius_card">14dp</dimen>
+    <dimen name="radius_card_small">10dp</dimen>
+    <dimen name="radius_button">10dp</dimen>
+    <dimen name="radius_input">10dp</dimen>
+    <dimen name="radius_bottom_sheet">22dp</dimen>
+    <dimen name="radius_chip">8dp</dimen>
+    <dimen name="radius_badge">999dp</dimen>
+
+    <!-- Elevation & Strokes -->
+    <dimen name="elevation_card">0dp</dimen>
+    <dimen name="stroke_width_card">1dp</dimen>
+</resources>

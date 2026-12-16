@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Reusable Card Style -->
+    <style name="Widget.PurchaseVault.Card" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">?attr/colorSurface</item>
+        <item name="strokeColor">?attr/colorOutlineVariant</item>
+        <item name="strokeWidth">@dimen/stroke_width_card</item>
+        <item name="cardElevation">@dimen/elevation_card</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.PurchaseVault.Card</item>
+    </style>
+
+    <!-- Primary Filled Button -->
+    <style name="Widget.PurchaseVault.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/height_button</item>
+        <item name="android:textAppearance">@style/TextAppearance.PurchaseVault.ButtonLabel</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.PurchaseVault.Button</item>
+    </style>
+
+    <!-- Secondary Outlined Button -->
+    <style name="Widget.PurchaseVault.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/height_button</item>
+        <item name="android:textAppearance">@style/TextAppearance.PurchaseVault.ButtonLabel</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.PurchaseVault.Button</item>
+        <item name="strokeColor">?attr/colorOutline</item>
+    </style>
+
+    <!-- Text Button -->
+    <style name="Widget.PurchaseVault.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:minHeight">@dimen/height_button_compact</item>
+        <item name="android:textAppearance">@style/TextAppearance.PurchaseVault.ButtonLabel</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.PurchaseVault.Button</item>
+    </style>
+
+    <!-- TextInputLayout -->
+    <style name="Widget.PurchaseVault.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">@dimen/radius_input</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_input</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_input</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_input</item>
+        <item name="boxStrokeColor">?attr/colorOutline</item>
+    </style>
+
+    <!-- Subtle Horizontal Section Divider -->
+    <style name="Widget.PurchaseVault.Divider" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">?attr/colorOutlineVariant</item>
+    </style>
+
+    <!-- Bottom Sheet Dialog -->
+    <style name="Widget.PurchaseVault.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">?attr/colorSurface</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.PurchaseVault.BottomSheet</item>
+    </style>
+
+    <style name="ThemeOverlay.PurchaseVault.BottomSheetDialog" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.PurchaseVault.BottomSheet</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:navigationBarColor">?attr/colorSurface</item>
+    </style>
+</resources>

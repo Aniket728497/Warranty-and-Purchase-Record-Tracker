@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- PurchaseVault Approved Dark Palette (Google Stitch Design Tokens) -->
+    <color name="pv_dark_primary">#7779C9</color>
+    <color name="pv_dark_on_primary">#141329</color>
+    <color name="pv_dark_primary_container">#353153</color>
+    <color name="pv_dark_on_primary_container">#E6E4FF</color>
+
+    <color name="pv_dark_secondary">#8A9BCB</color>
+    <color name="pv_dark_on_secondary">#161B2E</color>
+    <color name="pv_dark_secondary_container">#2D344C</color>
+    <color name="pv_dark_on_secondary_container">#DCE3FA</color>
+
+    <color name="pv_dark_tertiary">#82AAA2</color>
+    <color name="pv_dark_on_tertiary">#112420</color>
+    <color name="pv_dark_tertiary_container">#253A36</color>
+    <color name="pv_dark_on_tertiary_container">#D0EDE6</color>
+
+    <color name="pv_dark_background">#1F1F23</color>
+    <color name="pv_dark_surface">#27272D</color>
+    <color name="pv_dark_surface_variant">#303039</color>
+    <color name="pv_dark_outline">#41414D</color>
+    <color name="pv_dark_outline_variant">#34343E</color>
+
+    <color name="pv_dark_text_primary">#F2F0F8</color>
+    <color name="pv_dark_text_secondary">#AAA7B8</color>
+
+    <color name="pv_dark_success">#83BFA5</color>
+    <color name="pv_dark_on_success">#10261D</color>
+    <color name="pv_dark_success_container">#263D36</color>
+    <color name="pv_dark_on_success_container">#C6EBD9</color>
+
+    <color name="pv_dark_warning">#E8BB78</color>
+    <color name="pv_dark_on_warning">#2B1E08</color>
+    <color name="pv_dark_warning_container">#453927</color>
+    <color name="pv_dark_on_warning_container">#FBE0B8</color>
+
+    <color name="pv_dark_error">#D98E98</color>
+    <color name="pv_dark_on_error">#2E1117</color>
+    <color name="pv_dark_error_container">#432D34</color>
+    <color name="pv_dark_on_error_container">#F9D7DC</color>
+
+    <!-- Soft Editorial Statistics Icon Trio (distinct from urgency & primary accents) -->
+    <color name="pv_stat_purchases">#8BA7D0</color>
+    <color name="pv_stat_warranties">#D6C6A5</color>
+    <color name="pv_stat_deadlines">#B89BB8</color>
+
+    <!-- Light Mode Counterparts (Harmonized with Primary Lavender/Mint/Peach/Blue) -->
+    <color name="pv_light_primary">#5B5DB3</color>
+    <color name="pv_light_on_primary">#FFFFFF</color>
+    <color name="pv_light_primary_container">#E4E4FA</color>
+    <color name="pv_light_on_primary_container">#1E1D47</color>
+
+    <color name="pv_light_secondary">#5A6B9C</color>
+    <color name="pv_light_on_secondary">#FFFFFF</color>
+    <color name="pv_light_secondary_container">#E0E7FA</color>
+    <color name="pv_light_on_secondary_container">#1B2542</color>
+
+    <color name="pv_light_tertiary">#4F7B73</color>
+    <color name="pv_light_on_tertiary">#FFFFFF</color>
+    <color name="pv_light_tertiary_container">#D4EBE6</color>
+    <color name="pv_light_on_tertiary_container">#122B27</color>
+
+    <color name="pv_light_background">#F6F6FA</color>
+    <color name="pv_light_surface">#FFFFFF</color>
+    <color name="pv_light_surface_variant">#ECECF3</color>
+    <color name="pv_light_outline">#D0D0DC</color>
+    <color name="pv_light_outline_variant">#E3E3EC</color>
+
+    <color name="pv_light_text_primary">#1C1C24</color>
+    <color name="pv_light_text_secondary">#626072</color>
+
+    <color name="pv_light_success">#387A5F</color>
+    <color name="pv_light_on_success">#FFFFFF</color>
+    <color name="pv_light_success_container">#D6EFE4</color>
+    <color name="pv_light_on_success_container">#123325</color>
+
+    <color name="pv_light_warning">#9A6820</color>
+    <color name="pv_light_on_warning">#FFFFFF</color>
+    <color name="pv_light_warning_container">#F9E7CB</color>
+    <color name="pv_light_on_warning_container">#362105</color>
+
+    <color name="pv_light_error">#B04B59</color>
+    <color name="pv_light_on_error">#FFFFFF</color>
+    <color name="pv_light_error_container">#F9DDE1</color>
+    <color name="pv_light_on_error_container">#3B1319</color>
+</resources>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light Theme (Secondary fallback; app defaults to the approved dark appearance) -->
+    <style name="Base.Theme.PurchaseVault" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/pv_light_primary</item>
+        <item name="colorOnPrimary">@color/pv_light_on_primary</item>
+        <item name="colorPrimaryContainer">@color/pv_light_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/pv_light_on_primary_container</item>
+
+        <item name="colorSecondary">@color/pv_light_secondary</item>
+        <item name="colorOnSecondary">@color/pv_light_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/pv_light_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/pv_light_on_secondary_container</item>
+
+        <item name="colorTertiary">@color/pv_light_tertiary</item>
+        <item name="colorOnTertiary">@color/pv_light_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/pv_light_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/pv_light_on_tertiary_container</item>
+
+        <item name="android:colorBackground">@color/pv_light_background</item>
+        <item name="colorOnBackground">@color/pv_light_text_primary</item>
+        <item name="colorSurface">@color/pv_light_surface</item>
+        <item name="colorOnSurface">@color/pv_light_text_primary</item>
+        <item name="colorSurfaceVariant">@color/pv_light_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/pv_light_text_secondary</item>
+
+        <item name="colorOutline">@color/pv_light_outline</item>
+        <item name="colorOutlineVariant">@color/pv_light_outline_variant</item>
+
+        <item name="colorError">@color/pv_light_error</item>
+        <item name="colorOnError">@color/pv_light_on_error</item>
+        <item name="colorErrorContainer">@color/pv_light_error_container</item>
+        <item name="colorOnErrorContainer">@color/pv_light_on_error_container</item>
+
+        <!-- Custom Semantic Status Colors -->
+        <item name="colorSuccess">@color/pv_light_success</item>
+        <item name="colorOnSuccess">@color/pv_light_on_success</item>
+        <item name="colorSuccessContainer">@color/pv_light_success_container</item>
+        <item name="colorOnSuccessContainer">@color/pv_light_on_success_container</item>
+
+        <item name="colorWarning">@color/pv_light_warning</item>
+        <item name="colorOnWarning">@color/pv_light_on_warning</item>
+        <item name="colorWarningContainer">@color/pv_light_warning_container</item>
+        <item name="colorOnWarningContainer">@color/pv_light_on_warning_container</item>
+
+        <!-- System Bars -->
+        <item name="android:statusBarColor">@color/pv_light_background</item>
+        <item name="android:navigationBarColor">@color/pv_light_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- Shapes & Transitions -->
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.PurchaseVault.SmallComponent</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.PurchaseVault.MediumComponent</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.PurchaseVault.LargeComponent</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.PurchaseVault.BottomSheetDialog</item>
+        <item name="android:windowActivityTransitions">true</item>
+    </style>
+
+    <style name="Theme.PurchaseVault" parent="Base.Theme.PurchaseVault" />
+
+    <style name="Theme.PurchaseVault.SearchOverlay" parent="Theme.PurchaseVault">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowActivityTransitions">false</item>
+    </style>
+</resources>

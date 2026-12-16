@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="84dp"
+    android:height="96dp"
+    android:viewportWidth="84"
+    android:viewportHeight="96">
+
+    <!-- Subtle drop shadow under receipt -->
+    <path
+        android:fillColor="#18000000"
+        android:pathData="M21,16H65V82C65,85.31 62.31,88 59,88H27C23.69,88 21,85.31 21,82V16Z" />
+
+    <!-- Receipt Paper Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M19,12H63V79C63,82.31 60.31,85 57,85H25C21.69,85 19,82.31 19,79V12Z" />
+
+    <!-- Receipt Top Serrated Edge -->
+    <path
+        android:fillColor="#E3E3EC"
+        android:pathData="M19,12L23,9L27,12L31,9L35,12L39,9L43,12L47,9L51,12L55,9L59,12L63,9V14H19V12Z" />
+
+    <!-- Mint Shield Badge at Top Center -->
+    <path
+        android:fillColor="@color/pv_dark_success_container"
+        android:pathData="M41,28m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+    <path
+        android:fillColor="@color/pv_dark_success"
+        android:pathData="M41,21.5L35.5,24V28.2C35.5,31.6 37.85,34.77 41,35.6C44.15,35.77 46.5,31.6 46.5,28.2V24L41,21.5Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M39.8,30.6L37.8,28.6L38.7,27.7L39.8,28.8L43.3,25.3L44.2,26.2L39.8,30.6Z" />
+
+    <!-- Minimal Receipt Lines -->
+    <path
+        android:fillColor="#D9D9E4"
+        android:pathData="M27,45H55V48H27V45ZM27,53H49V56H27V53ZM27,61H55V64H27V61ZM27,69H43V72H27V69Z" />
+
+    <!-- Curled Bottom Lip -->
+    <path
+        android:fillColor="#F0EFF6"
+        android:pathData="M19,79H63V81C63,83.21 61.21,85 59,85H23C20.79,85 19,83.21 19,81V79Z" />
+</vector>

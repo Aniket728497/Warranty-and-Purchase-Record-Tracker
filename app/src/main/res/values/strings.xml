@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PurchaseVault</string>
+    <string name="app_tagline">Offline Warranty &amp; Purchase Record Keeper</string>
+    <string name="placeholder_status">Foundation initialized</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_add">Add</string>
+    <string name="nav_purchases">Purchases</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cd_nav_add">Add Purchase</string>
+
+    <!-- Placeholder Destination Labels -->
+    <string name="title_home">Home Dashboard</string>
+    <string name="subtitle_home">Overview of warranties, upcoming return deadlines, and recent purchases will appear here.</string>
+
+    <string name="title_calendar">Deadline Calendar</string>
+    <string name="subtitle_calendar">Monthly warranty expirations and return deadline events will appear here.</string>
+
+    <string name="title_purchases">Purchase Library</string>
+    <string name="subtitle_purchases">Searchable and filterable list of all registered purchases will appear here.</string>
+
+    <string name="title_settings">Settings</string>
+    <string name="subtitle_settings">Notifications, appearance, backup &amp; restore, and app preferences will appear here.</string>
+
+    <!-- Add Purchase Bottom Sheet -->
+    <string name="add_purchase_sheet_title">Add Purchase</string>
+    <string name="cd_close_sheet">Close</string>
+
+    <string name="action_scan_receipt_title">Scan Receipt With Camera</string>
+    <string name="action_scan_receipt_desc">Capture a receipt using your camera.</string>
+
+    <string name="action_import_receipt_title">Import PDF or Photo</string>
+    <string name="action_import_receipt_desc">Choose an existing invoice from your device.</string>
+
+    <string name="action_manual_entry_title">Enter Details Manually</string>
+    <string name="action_manual_entry_desc">Log product, warranty and return information.</string>
+
+    <!-- Temporary Action Feedback -->
+    <string name="feedback_scan_selected">Camera receipt scanner will open here.</string>
+    <string name="feedback_import_selected">Document &amp; photo picker will open here.</string>
+    <string name="feedback_manual_selected">Manual purchase form will open here.</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_greeting">Good morning</string>
+    <string name="home_title">Your purchases</string>
+    <string name="home_subtitle">Everything you own, in one place.</string>
+    <string name="home_subtitle_empty">Your personal purchase vault starts here.</string>
+    <string name="home_subtitle_deadlines_one">1 deadline needs your attention.</string>
+    <string name="home_subtitle_deadlines_many">%1$d deadlines need your attention.</string>
+    <string name="home_subtitle_all_good">Everything is looking good.</string>
+    <string name="home_subtitle_organised">Your purchases, organised in one place.</string>
+    <string name="home_search_hint">Search purchases, stores…</string>
+
+    <string name="stat_label_purchases">Purchases</string>
+    <string name="stat_label_warranties">Active\nWarranties</string>
+    <string name="stat_label_deadlines">Upcoming\nDeadlines</string>
+
+    <string name="section_upcoming_deadlines">Upcoming deadlines</string>
+    <string name="section_deadline_radar">Your next 20 days</string>
+    <string name="radar_approaching_one">1 approaching</string>
+    <string name="radar_approaching_many">%1$d approaching</string>
+    <string name="radar_today">TODAY</string>
+    <string name="radar_empty_title">You\'re all caught up.</string>
+    <string name="radar_empty_subtitle">No warranty or return deadlines approaching.</string>
+    <string name="cd_deadline_radar_summary">%1$d upcoming deadlines in the next 20 days. Nearest: %2$s in %3$d days.</string>
+    <string name="action_see_all">See all</string>
+    <string name="action_see_all_count">See all (%1$d)</string>
+    <string name="radar_same_day_index">%1$d of %2$d</string>
+
+    <!-- Quick Purchase Overview Modal -->
+    <string name="overview_section_purchase">Purchase Information</string>
+    <string name="overview_section_warranty">Warranty</string>
+    <string name="overview_section_return">Return</string>
+    <string name="overview_section_notes">Notes</string>
+    <string name="overview_section_attachments">Attachments</string>
+    <string name="overview_label_status">Status</string>
+    <string name="overview_label_duration">Duration</string>
+    <string name="overview_label_expires">Expires</string>
+    <string name="overview_label_deadline">Deadline</string>
+    <string name="overview_status_active">Active</string>
+    <string name="overview_status_expires_soon">Expires soon</string>
+    <string name="overview_status_expired">Expired</string>
+    <string name="overview_status_upcoming">Upcoming</string>
+    <string name="overview_status_completed">Completed</string>
+    <string name="overview_status_not_configured">Not configured</string>
+    <string name="overview_action_view_receipt">View Receipt</string>
+    <string name="overview_action_view_photo">View Product Photo</string>
+    <string name="overview_action_full_details">View Full Details \u2192</string>
+
+    <!-- Security & Privacy -->
+    <string name="settings_section_security">Security &amp; Privacy</string>
+    <string name="settings_biometric_lock">Vault lock</string>
+    <string name="settings_biometric_lock_desc">Require fingerprint, face, or device PIN to open</string>
+    <string name="settings_screen_privacy">Hide screen previews</string>
+    <string name="settings_screen_privacy_desc">Mask PurchaseVault in Recents and block screenshots</string>
+    <string name="settings_biometric_unavailable">Set up a screen lock or biometric in Android Settings first.</string>
+    <string name="biometric_prompt_title">Unlock PurchaseVault</string>
+    <string name="biometric_prompt_subtitle">Authenticate to view your saved purchases and receipts</string>
+    <string name="section_recent_purchases">Recent purchases</string>
+    <string name="section_recently_added">Recently added</string>
+    <string name="action_view_all">View all</string>
+
+    <!-- Home Dashboard Empty State -->
+    <string name="empty_home_title">Your vault awaits.</string>
+    <string name="empty_home_subtitle">Add your first purchase to keep everything organised.</string>
+    <string name="empty_home_cta">Add your first purchase</string>
+
+    <!-- Home Dashboard Temporary Feedback -->
+    <string name="feedback_search_coming_soon">Search will be available in Purchase Library.</string>
+    <string name="feedback_see_all_deadlines">Full deadline list will open here.</string>
+    <string name="feedback_view_all_purchases">Full purchase library will open here.</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Everything you buy, organized.</string>
+    <string name="onboarding_desc_1">Keep all your purchase records, receipts and product information together in one place.</string>
+
+    <string name="onboarding_title_2">Receipts, without the paperwork.</string>
+    <string name="onboarding_desc_2">Scan or import receipts and automatically extract useful purchase information.</string>
+
+    <string name="onboarding_title_3">Never miss a deadline.</string>
+    <string name="onboarding_desc_3">Track warranties, return windows and important reminders effortlessly.</string>
+
+    <string name="onboarding_action_skip">Skip</string>
+    <string name="onboarding_action_next">Next</string>
+    <string name="onboarding_action_get_started">Get Started</string>
+
+    <!-- Search & Search Results -->
+    <string name="cd_back">Back</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="search_input_hint">Search purchases, sellers, invoices…</string>
+    <string name="search_recent_title">Recent searches</string>
+    <string name="search_recent_clear">Clear</string>
+    <string name="search_recent_empty">No recent searches</string>
+    <string name="search_results_title">Search results</string>
+    <string name="search_no_results_title">No purchases found</string>
+    <string name="search_no_results_subtitle">Try searching with a different product, seller or invoice number.</string>
+    <string name="feedback_search_result_selected">Purchase details for %1$s will open here.</string>
+
+    <plurals name="search_results_count">
+        <item quantity="one">%d purchase found</item>
+        <item quantity="other">%d purchases found</item>
+    </plurals>
+
+    <!-- Receipt Scanner & Captured Preview -->
+    <string name="cd_flash_toggle">Toggle flash</string>
+    <string name="cd_gallery_import">Import from gallery</string>
+    <string name="cd_capture_receipt">Capture receipt</string>
+    <string name="scanner_guide_title">Position your receipt inside the frame.</string>
+    <string name="scanner_guide_subtitle">Make sure the text is clearly visible.</string>
+    <string name="scanner_permission_title">Camera access needed</string>
+    <string name="scanner_permission_desc">Allow camera access to scan your receipt, or choose an existing photo from your gallery.</string>
+    <string name="scanner_permission_cta">Grant Camera Permission</string>
+    <string name="scanner_gallery_fallback">Choose from Gallery</string>
+    <string name="scanner_camera_unavailable">Camera is unavailable on this device. You can still import a receipt photo from your gallery.</string>
+    <string name="scanner_capture_failed">Unable to capture receipt. Please try again.</string>
+    <string name="scanner_image_load_failed">Unable to load the selected image.</string>
+    <string name="captured_receipt_title">Captured receipt</string>
+    <string name="action_retake">Retake</string>
+    <string name="action_continue">Continue</string>
+    <string name="feedback_receipt_ready">Receipt image ready for verification.</string>
+
+    <!-- Receipt Import & On-Device OCR -->
+    <string name="import_title">Import receipt</string>
+    <string name="import_subtitle">Review your selected file before extracting details.</string>
+    <string name="import_ready_status">%1$s · Ready for OCR</string>
+    <string name="action_change_file">Change File</string>
+
+    <string name="import_picker_title">Choose receipt source</string>
+    <string name="import_picker_photo">Photo (JPEG / PNG)</string>
+    <string name="import_picker_pdf">PDF Document</string>
+    <string name="import_unsupported_file">Unsupported file format. Please select a JPEG, PNG, or PDF.</string>
+    <string name="import_load_failed">Unable to open the selected file.</string>
+
+    <string name="ocr_header_label">On-device OCR</string>
+    <string name="ocr_reading_title">Reading your receipt…</string>
+    <string name="ocr_reading_desc">We\'re extracting purchase information. You can review everything before saving to your vault.</string>
+    <string name="ocr_success_badge">Receipt processed successfully.</string>
+    <string name="ocr_success_desc">Review the extracted store, date, and items before saving to your vault.</string>
+    <string name="ocr_error_title">Couldn\'t read this receipt.</string>
+    <string name="ocr_error_desc">Try another image or enter the information manually.</string>
+    <string name="action_try_again">Try Again</string>
+    <string name="action_enter_manually">Enter Manually</string>
+    <string name="feedback_ocr_extracted">Extracted %1$d characters for purchase review.</string>
+
+    <!-- Purchase Details & Management Workflow -->
+    <string name="step_1_of_2">Step 1 of 2</string>
+    <string name="step_2_of_2">Step 2 of 2</string>
+
+    <!-- Screen 1: Purchase Details -->
+    <string name="purchase_details_title">Purchase details</string>
+    <string name="purchase_ocr_notice">Details extracted from your receipt. Please review them.</string>
+    <string name="attached_receipt_label">Attached receipt</string>
+    <string name="attached_receipt_hint">Tap fields below to edit.</string>
+    <string name="action_view_receipt">View receipt</string>
+    <string name="action_view_photo">View photo</string>
+    <string name="label_product_name">Product Name</string>
+    <string name="hint_product_name">e.g. Sony WH-1000XM5 Headphones</string>
+    <string name="label_category">Category</string>
+    <string name="label_seller_store">Seller / Store</string>
+    <string name="label_seller">Seller</string>
+    <string name="hint_seller">e.g. Best Buy</string>
+    <string name="label_purchase_date">Purchase Date</string>
+    <string name="label_purchase_price">Purchase Price</string>
+    <string name="hint_purchase_price">e.g. ₹29,999</string>
+    <string name="section_optional_details">Optional details</string>
+    <string name="label_not_required">Not required</string>
+    <string name="label_invoice_number">Invoice Number</string>
+    <string name="hint_invoice_number">e.g. BBY-2026-88412</string>
+    <string name="label_additional_notes">Additional Notes</string>
+    <string name="label_notes">Notes</string>
+    <string name="hint_notes">Color, payment method, or notes</string>
+    <string name="error_required_field">This field is required</string>
+    <string name="feedback_no_attachment">No attachment available for this purchase.</string>
+
+    <!-- Screen 2: Warranty & Returns -->
+    <string name="warranty_returns_title">Warranty &amp; returns</string>
+    <string name="warranty_returns_subtitle_named">Set up coverage and return windows for your %1$s.</string>
+    <string name="warranty_returns_subtitle_generic">Set up coverage and return windows for your purchase.</string>
+    <string name="section_warranty">Warranty</string>
+    <string name="label_has_warranty">Has warranty?</string>
+    <string name="label_warranty_provider">Warranty provider</string>
+    <string name="hint_warranty_provider">e.g. Sony India – Manufacturer</string>
+    <string name="label_warranty_duration">Warranty duration</string>
+    <string name="label_start_date">Start date</string>
+    <string name="label_expiration_date">Expiration date</string>
+    <string name="section_returns">Returns</string>
+    <string name="label_eligible_for_return">Eligible for return?</string>
+    <string name="label_return_period">Return period</string>
+    <string name="label_return_deadline">Return deadline</string>
+
+    <!-- Screen 3: Purchase Summary -->
+    <string name="summary_title">Review your purchase</string>
+    <string name="summary_subtitle">Check the details before saving.</string>
+    <string name="action_edit">Edit</string>
+    <string name="summary_duration">Duration</string>
+    <string name="summary_expiration_date">Expiration date</string>
+    <string name="summary_return_eligibility">Return eligibility</string>
+    <string name="summary_return_deadline">Return deadline</string>
+    <string name="summary_eligible_format">Eligible · %1$s</string>
+    <string name="summary_no_warranty">No warranty</string>
+    <string name="summary_no_return">Not eligible for return</string>
+    <string name="summary_attachments">Attachments</string>
+    <string name="summary_receipt">Receipt</string>
+    <string name="summary_no_receipt">No receipt attached</string>
+    <string name="action_save_purchase">Save Purchase</string>
+
+    <!-- Screen 4: Purchase Saved -->
+    <string name="saved_title">Purchase saved\nsuccessfully.</string>
+    <string name="saved_subtitle_named">%1$s has been added to your vault with warranty and return reminders.</string>
+    <string name="saved_subtitle_generic">Your purchase has been added to your vault with warranty and return reminders.</string>
+    <string name="action_view_purchase">View Purchase</string>
+    <string name="action_go_to_home">Go to Home</string>
+
+    <!-- Screen 5: Edit Purchase -->
+    <string name="edit_purchase_title">Edit purchase</string>
+    <string name="edit_purchase_subtitle">Update your purchase information.</string>
+    <string name="label_product">Product</string>
+    <string name="action_save_changes">Save Changes</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="feedback_changes_saved">Purchase changes saved.</string>
+
+    <!-- Calendar -->
+    <string name="calendar_title">Calendar</string>
+    <string name="cd_prev_month">Previous month</string>
+    <string name="cd_next_month">Next month</string>
+    <string name="legend_warranty">Warranty</string>
+    <string name="legend_return_deadline">Return deadline</string>
+    <string name="legend_completed">Completed</string>
+    <string name="legend_holiday">Holiday</string>
+    <string name="events_on_this_day">Events on this day</string>
+    <string name="calendar_no_events">No events on this date.</string>
+    <string name="calendar_upcoming_deadlines">Upcoming Deadlines</string>
+    <string name="calendar_no_upcoming_deadlines">No upcoming warranties or return deadlines.</string>
+    <string name="calendar_deadline_warranty">Warranty · %1$s</string>
+    <string name="calendar_deadline_return">Return deadline · %1$s</string>
+    <string name="event_warranty_expiration">Warranty expiration · %1$s</string>
+    <string name="event_return_deadline">Return deadline · %1$s</string>
+    <string name="event_return_completed">Return completed · %1$s</string>
+    <string name="event_public_holiday">Public holiday · %1$s</string>
+    <string name="event_observance">Observance · %1$s</string>
+    <string name="event_bar_type_warranty">: Warranty Expiration</string>
+    <string name="event_bar_type_return">: Return Deadline</string>
+    <string name="event_bar_type_completed">: Completed</string>
+    <string name="event_bar_type_holiday">: Holiday</string>
+
+    <!-- Upcoming Deadlines -->
+    <string name="upcoming_deadlines_title">Upcoming deadlines</string>
+    <string name="upcoming_deadlines_subtitle">Stay ahead of important dates.</string>
+    <string name="chip_all">All</string>
+    <string name="chip_returns">Returns</string>
+    <string name="chip_warranties">Warranties</string>
+    <string name="deadlines_empty_title">No upcoming deadlines</string>
+    <string name="deadlines_empty_subtitle">Deadlines for your active purchases will appear here.</string>
+    <string name="days_left_format">%1$d days left</string>
+    <string name="one_day_left">1 day left</string>
+    <string name="due_today">Due today</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Make PurchaseVault yours.</string>
+    <string name="settings_section_notifications">Notifications</string>
+    <string name="settings_enable_notifications">Enable notifications</string>
+    <string name="settings_enable_notifications_desc">Alerts for upcoming deadlines</string>
+    <string name="settings_return_reminders">Return reminder preferences</string>
+    <string name="settings_return_reminders_desc">%1$d days before deadline</string>
+    <string name="settings_warranty_reminders">Warranty reminder preferences</string>
+    <string name="settings_warranty_reminders_desc">%1$d days before expiration</string>
+
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">Follow System</string>
+
+    <string name="settings_section_data">Data management</string>
+    <string name="settings_export_backup">Export Backup</string>
+    <string name="settings_restore_backup">Restore Backup</string>
+    <string name="settings_archived_purchases">Archived Purchases</string>
+    <string name="settings_delete_all">Delete All Data</string>
+
+    <string name="settings_section_about">About</string>
+    <string name="settings_about_app">About PurchaseVault</string>
+    <string name="settings_version_label">Version</string>
+    <string name="settings_version_value">v1.4.2</string>
+    <string name="settings_privacy_info">Privacy information</string>
+    <string name="settings_privacy_desc">All records stay offline on your device.</string>
+
+    <string name="dialog_about_message">PurchaseVault is an offline-first purchase, receipt, warranty, and return deadline tracker built with Java, XML, and on-device ML Kit OCR.</string>
+    <string name="dialog_restore_confirm_title">Restore backup?</string>
+    <string name="dialog_restore_confirm_message">Restoring this backup will replace your current in-memory purchase records with the contents of the selected archive.</string>
+    <string name="dialog_delete_all_title">Delete all data?</string>
+    <string name="dialog_delete_all_message">This will permanently remove all purchase records and attachments from this device.</string>
+    <string name="feedback_backup_exported">Backup exported successfully.</string>
+    <string name="feedback_backup_export_failed">Unable to export backup.</string>
+    <string name="feedback_backup_restored">Restored %1$d purchase records.</string>
+    <string name="feedback_backup_invalid">Invalid or incompatible backup file.</string>
+    <string name="feedback_all_data_deleted">All purchase data deleted.</string>
+    <string name="feedback_archived_none">No archived purchases.</string>
+
+    <!-- Delete Purchase Dialog -->
+    <string name="delete_purchase_title">Delete this purchase?</string>
+    <string name="delete_purchase_message">This will permanently remove the purchase record and its associated information.</string>
+    <string name="action_delete">Delete</string>
+    <string name="feedback_purchase_deleted">Purchase deleted.</string>
+
+    <!-- Archived Purchases -->
+    <string name="archived_purchases_title">Archived purchases</string>
+    <string name="archived_purchases_subtitle">Hidden from active lists and deadlines.</string>
+    <string name="action_archive">Archive</string>
+    <string name="action_unarchive">Unarchive</string>
+    <string name="archived_empty_title">No archived purchases</string>
+    <string name="archived_empty_subtitle">Purchases you archive will appear here.</string>
+    <string name="feedback_purchase_archived">Purchase archived.</string>
+    <string name="feedback_purchase_unarchived">Purchase restored to active library.</string>
+
+    <!-- Purchases Library Empty State & Empty Search State -->
+    <string name="empty_library_title">Your library is empty</string>
+    <string name="empty_library_subtitle">Nothing here yet.</string>
+    <string name="search_empty_library_title">Nothing to search for</string>
+    <string name="search_empty_library_subtitle">Add a purchase to your library first, and you can search for it here.</string>
+
+    <!-- Pre-Return / Claim Checklist -->
+    <string name="label_checklist">Pre-return / claim checklist</string>
+    <string name="overview_section_checklist">Pre-return &amp; claim checklist</string>
+    <string name="hint_add_checklist_item">Add checklist item</string>
+    <string name="action_add_checklist">Add</string>
+    <string name="checklist_preset_box">Original box</string>
+    <string name="checklist_preset_accessories">Accessories packed</string>
+    <string name="checklist_preset_serial">Serial number noted</string>
+    <string name="checklist_preset_receipt">Receipt attached</string>
+    <string name="cd_remove_checklist_item">Remove checklist item</string>
+
+    <!-- Purchases Library Filters & Sort -->
+    <string name="filter_all">All</string>
+    <string name="filter_active_warranty">Active Warranty</string>
+    <string name="filter_expiring_soon">Expiring Soon</string>
+    <string name="filter_category_all">Category</string>
+    <string name="sort_recent">Sort: Recent</string>
+    <string name="sort_price_high">Sort: Price ↓</string>
+    <string name="sort_price_low">Sort: Price ↑</string>
+    <string name="sort_nearest_expiry">Sort: Nearest Expiry</string>
+    <string name="empty_filtered_title">No matching purchases</string>
+    <string name="empty_filtered_subtitle">Try clearing or changing your active filters.</string>
+    <string name="cd_edit_purchase">Edit purchase</string>
+    <string name="action_delete_purchase">Delete Purchase</string>
+</resources>

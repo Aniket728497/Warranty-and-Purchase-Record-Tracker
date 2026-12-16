@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+
+    <!-- Subtle background glow -->
+    <path
+        android:fillColor="#1A7779C9"
+        android:pathData="M120,90m-68,0a68,68 0,1 1,136 0a68,68 0,1 1,-136 0" />
+
+    <!-- Organizer Folder / Wallet Base -->
+    <path
+        android:fillColor="#2D2B45"
+        android:pathData="M56,48C56,41.37 61.37,36 68,36H172C178.63,36 184,41.37 184,48V132C184,138.63 178.63,144 172,144H68C61.37,144 56,138.63 56,132V48Z" />
+
+    <!-- Inner Pocket -->
+    <path
+        android:fillColor="@color/pv_dark_primary"
+        android:pathData="M56,74H184V132C184,138.63 178.63,144 172,144H68C61.37,144 56,138.63 56,132V74Z" />
+
+    <!-- Card 1 (Peach) -->
+    <path
+        android:fillColor="@color/pv_dark_warning"
+        android:pathData="M72,52C72,48.69 74.69,46 78,46H122C125.31,46 128,48.69 128,52V74H72V52Z" />
+
+    <!-- Card 2 (Blue) -->
+    <path
+        android:fillColor="@color/pv_dark_secondary"
+        android:pathData="M82,60C82,56.69 84.69,54 88,54H134C137.31,54 140,56.69 140,60V74H82V60Z" />
+
+    <!-- Receipt Slip -->
+    <path
+        android:fillColor="@color/pv_dark_text_primary"
+        android:pathData="M128,84H168V132L162,128L156,132L150,128L144,132L138,128L132,132L128,129V84Z" />
+    <path
+        android:fillColor="@color/pv_dark_text_secondary"
+        android:pathData="M135,93H161V96H135V93ZM135,101H157V104H135V101ZM135,109H152V112H135V109ZM135,117H161V120H135V117Z" />
+
+    <!-- Mint Shield Badge -->
+    <path
+        android:fillColor="@color/pv_dark_success"
+        android:pathData="M164,46L146,54V68C146,79.1 153.68,89.48 164,92C174.32,89.48 182,79.1 182,68V54L164,46Z" />
+    <path
+        android:fillColor="@color/pv_dark_on_success"
+        android:pathData="M161.2,74.8L155,68.6L157.4,66.2L161.2,70L170.6,60.6L173,63L161.2,74.8Z" />
+
+    <!-- Wallet Clasp -->
+    <path
+        android:fillColor="@color/pv_dark_on_primary_container"
+        android:pathData="M174,98H190C192.21,98 194,99.79 194,102V114C194,116.21 192.21,118 190,118H174C171.79,118 170,116.21 170,114V102C170,99.79 171.79,98 174,98Z" />
+</vector>
