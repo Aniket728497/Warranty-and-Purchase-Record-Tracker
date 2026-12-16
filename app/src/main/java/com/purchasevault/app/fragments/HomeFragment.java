@@ -4,6 +4,7 @@ import android.animation.ValueAnimator;
 import android.content.Intent;
 import android.content.res.ColorStateList;
 import android.graphics.Color;
+import android.graphics.drawable.GradientDrawable;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -11,6 +12,7 @@ import android.view.ViewGroup;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.core.graphics.ColorUtils;
 import androidx.fragment.app.Fragment;
 import androidx.interpolator.view.animation.FastOutSlowInInterpolator;
 import androidx.lifecycle.ViewModelProvider;
@@ -65,8 +67,22 @@ public class HomeFragment extends Fragment {
         super.onViewCreated(view, savedInstanceState);
 
         viewModel = new ViewModelProvider(this).get(HomeViewModel.class);
+        setupBottomFadeScrim();
         setupClickListeners();
         observeViewModel();
+    }
+
+    private void setupBottomFadeScrim() {
+        int bgColor = MaterialColors.getColor(binding.getRoot(), android.R.attr.colorBackground);
+        GradientDrawable scrim = new GradientDrawable(
+                GradientDrawable.Orientation.TOP_BOTTOM,
+                new int[]{
+                        ColorUtils.setAlphaComponent(bgColor, 0),
+                        ColorUtils.setAlphaComponent(bgColor, 165),
+                        ColorUtils.setAlphaComponent(bgColor, 245)
+                }
+        );
+        binding.homeBottomFade.setBackground(scrim);
     }
 
     private void setupClickListeners() {
@@ -106,6 +122,7 @@ public class HomeFragment extends Fragment {
             binding.dividerHeader.setVisibility(showEmpty ? View.VISIBLE : View.GONE);
             binding.layoutDashboardEmpty.setVisibility(showEmpty ? View.VISIBLE : View.GONE);
             binding.layoutDashboardPopulated.setVisibility(showEmpty ? View.GONE : View.VISIBLE);
+            binding.homeBottomFade.setVisibility(showEmpty ? View.GONE : View.VISIBLE);
             if (showEmpty) {
                 binding.viewEmptyArrow.post(() -> {
                     if (binding != null) {

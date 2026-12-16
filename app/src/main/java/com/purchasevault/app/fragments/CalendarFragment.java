@@ -3,6 +3,7 @@ package com.purchasevault.app.fragments;
 import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
 import android.animation.ValueAnimator;
+import android.graphics.drawable.GradientDrawable;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -12,12 +13,14 @@ import android.view.animation.PathInterpolator;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.core.graphics.ColorUtils;
 import androidx.fragment.app.Fragment;
 import androidx.lifecycle.ViewModelProvider;
 import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.google.android.material.color.MaterialColors;
 import com.purchasevault.app.R;
 import com.purchasevault.app.activities.PurchaseFlowActivity;
 import com.purchasevault.app.adapters.CalendarDayAdapter;
@@ -62,9 +65,23 @@ public class CalendarFragment extends Fragment {
         super.onViewCreated(view, savedInstanceState);
 
         viewModel = new ViewModelProvider(requireActivity()).get(CalendarViewModel.class);
+        setupBottomFadeScrim();
         setupRecyclerViews();
         setupListeners();
         observeViewModel();
+    }
+
+    private void setupBottomFadeScrim() {
+        int bgColor = MaterialColors.getColor(binding.getRoot(), android.R.attr.colorBackground);
+        GradientDrawable scrim = new GradientDrawable(
+                GradientDrawable.Orientation.TOP_BOTTOM,
+                new int[]{
+                        ColorUtils.setAlphaComponent(bgColor, 0),
+                        ColorUtils.setAlphaComponent(bgColor, 165),
+                        ColorUtils.setAlphaComponent(bgColor, 245)
+                }
+        );
+        binding.calendarBottomFade.setBackground(scrim);
     }
 
     private void setupRecyclerViews() {
